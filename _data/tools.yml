@@ -672,6 +672,22 @@
       url: https://cube.dev/integrations/Trino-Data-API
     - urltext: Announcement blog post
       url: https://cube.dev/blog/cube-integration-with-trino-sql-query-engine-for-big-data
+- name: Databrain
+  anchor: databrain
+  category: client-application
+  owner: other
+  logo: /assets/images/logos/databrain.png
+  logosmall: /assets/images/logos/databrain-small.png
+  description: |
+    Databrain is a web application for building and embedding dashboards.
+    Connect to a Trino coordinator, choose a catalog and schema, and use
+    the tables in that schema to build charts. You can embed the charts
+    and interactive filters in your application.
+  links:
+    - urltext: Databrain
+      url: https://www.usedatabrain.com/
+    - urltext: Connect Trino to Databrain
+      url: https://docs.usedatabrain.com/guides/datasources/connecting-data-sources-to-databrain/trino
 - name: Datadog
   anchor: datadog
   category: add-on
