@@ -756,6 +756,26 @@
       url: https://github.com/addlayer-io/dbine
     - urltext: DBine and Trino guide
       url: https://dbine.com/en/engines/trino
+- name: DbSchema
+  anchor: dbschema
+  category: client-application
+  owner: other
+  logo: /assets/images/logos/dbschema.png
+  logosmall: /assets/images/logos/dbschema-small.png
+  description: |
+    DbSchema is a desktop database design and documentation tool for Windows,
+    macOS, and Linux. It connects through the Trino JDBC driver, browses
+    catalogs, schemas, and tables, and shows the tables on ER diagrams.
+
+    Queries can be written in the SQL editor or built visually. DbSchema is a
+    commercial product with a free Community edition.
+  links:
+    - urltext: DbSchema
+      url: https://dbschema.com/
+    - urltext: DbSchema for Trino
+      url: https://dbschema.com/databases/trino/
+    - urltext: Trino JDBC driver and connection instructions
+      url: https://dbschema.com/jdbc-driver/trino.html
 - name: dbt
   anchor: dbt
   category: client-application
