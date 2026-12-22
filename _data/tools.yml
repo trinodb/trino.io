@@ -652,6 +652,25 @@
       url: https://www.coginiti.co/databases/trino/
     - urltext: Interview and demo with Coginiti from Trino Community Broadcast 53
       url: /episodes/53.html
+- name: Control Plane
+  anchor: control-plane
+  category: add-on
+  owner: other
+  logo: /assets/images/logos/control-plane.png
+  logosmall: /assets/images/logos/control-plane-small.png
+  description: |
+    Control Plane is a cloud platform that runs containers across AWS, Azure,
+    Google Cloud, and other providers. Its Trino template deploys a coordinator
+    and a worker tier you scale with a replica count, configures catalogs from
+    Control Plane secrets, and supports password authentication for the Web UI
+    and JDBC clients.
+  links:
+    - urltext: Control Plane
+      url: https://controlplane.com/
+    - urltext: Trino template documentation
+      url: https://docs.controlplane.com/template-catalog/templates/trino?utm_source=trino.io&utm_medium=community-projects&utm_campaign=upstream-trino
+    - urltext: Trino template source code
+      url: https://github.com/controlplane-com/templates/tree/main/trino
 - name: Cube
   anchor: cube
   category: client-application
