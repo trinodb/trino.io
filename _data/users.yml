@@ -488,6 +488,16 @@
   links:
     - urltext: View the Index Exchange website
       url: https://www.indexexchange.com/
+- name: InternetData
+  highlight: false
+  anchor: internetdata
+  logo: /assets/images/logos/internetdata.png
+  logosmall: /assets/images/logos/internetdata-small.png
+  testimonial: |
+    InternetData uses Trino to query its IP address, ASN and domain data.
+  links:
+    - urltext: View the InternetData website
+      url: https://internetdata.io/?utm_source=trino&utm_medium=referral&utm_campaign=listing
 - name: Jampp
   highlight: false
   anchor: jampp
@@ -1154,6 +1164,16 @@
       url: https://docs.upsolver.com/content/get-started/apache-iceberg
     - urltext: Presentation at Trino Summit 2022
       url: /blog/2022/12/23/trino-summit-2022-upsolver-recap.html
+- name: VPNDetection
+  highlight: false
+  anchor: vpndetection
+  logo: /assets/images/logos/vpndetection.png
+  logosmall: /assets/images/logos/vpndetection-small.png
+  testimonial: |
+    VPNDetection uses Trino to query its VPN, proxy and hosting IP data.
+  links:
+    - urltext: View the VPNDetection website
+      url: https://vpndetection.io/?utm_source=trino&utm_medium=referral&utm_campaign=listing
 - name: Wordfully
   highlight: false
   anchor: wordfully
