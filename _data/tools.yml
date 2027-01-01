@@ -1824,6 +1824,25 @@
       url: https://www.querybook.org/
     - urltext: Querybook with Trino tutorial
       url: https://docs.starburst.io/data-consumer/clients/querybook.html
+- name: QueryFlux
+  anchor: queryflux
+  category: add-on
+  owner: other
+  logo: /assets/images/logos/queryflux.png
+  logosmall: /assets/images/logos/queryflux-small.png
+  description: |
+    QueryFlux is an open source SQL proxy and router written in Rust. Trino
+    clients connect to it over the Trino HTTP protocol, and routing rules send
+    each query to a Trino cluster or to another engine, such as StarRocks or
+    DuckDB, with the SQL translated to that engine's dialect.
+
+    Cluster groups have concurrency limits and a queue, so dashboards and ETL
+    can use separate Trino clusters behind one address.
+  links:
+    - urltext: Source code
+      url: https://github.com/lakeops-org/queryflux
+    - urltext: Trino HTTP protocol support
+      url: https://queryflux.dev/docs/architecture/frontends/trino-http
 - name: Quix
   anchor: quix
   category: client-application
